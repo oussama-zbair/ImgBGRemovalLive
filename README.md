@@ -33,17 +33,7 @@ A modern, production-ready React frontend for AI-powered background removal. Upl
 npm install
 ```
 
-### Configuration
 
-Copy `.env.example` to `.env` and set your backend API URL:
-
-```bash
-cp .env.example .env
-```
-
-```env
-VITE_API_BASE_URL=https://your-api-domain.com
-```
 
 ### Development
 
